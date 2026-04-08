@@ -1,0 +1,14 @@
+# Core ML
+torch>=2.0.0
+transformers>=4.35.0
+
+# Audio processing
+librosa>=0.10.0
+scipy>=1.11.0
+
+# Numerics
+numpy>=1.24.0
+
+# Optional: high-quality audio resampling (used in pgd_attack_roblx_clean_to_toxic.py)
+# Falls back to scipy.signal.resample_poly if not installed
+resampy>=0.4.2
